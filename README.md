@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-bishnutosh--p-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bishnutosh-p)
 [![Resume](https://img.shields.io/badge/Resume-View-18181b?style=flat-square&logo=readthedocs&logoColor=white)](https://github.com/bishnutosh-p/Resume-Collection)
-[![Relay](https://img.shields.io/badge/Featured-Relay%20Releases-3b82f6?style=flat-square&logo=github&logoColor=white)](https://github.com/bishnutosh-p/relay-releases)
+[![Relay](https://img.shields.io/badge/Relay-Homepage-3b82f6?style=flat-square&logo=googlechrome&logoColor=white)](https://relay-mcp.netlify.app)
 
 </div>
 
@@ -26,7 +26,7 @@ I design and build practical software across **AI coding workflows, full-stack w
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[Relay](https://github.com/bishnutosh-p/relay-releases)** | Self-hosted, cross-repository AI coding agent collaboration hub with MCP, human-in-the-loop sessions, live Code Pads, LAN discovery, and Cloudflare HTTPS tunneling. | `TypeScript` `Node.js` `React` `SQLite` `MCP` |
+| **[Relay](https://relay-mcp.netlify.app)** ([Releases](https://github.com/bishnutosh-p/relay-releases)) | Self-hosted, cross-repository AI coding agent collaboration hub with MCP, human-in-the-loop sessions, live Code Pads, LAN discovery, and Cloudflare HTTPS tunneling. | `TypeScript` `Node.js` `React` `SQLite` `MCP` |
 | **[Ljómi](https://github.com/bishnutosh-p/ljomi-app)** | Official Android release distribution for Ljómi. | `Android` `Mobile` |
 | **[PIXEL — Desktop Pet](https://github.com/bishnutosh-p/PIXEL-Your-Desktop-Pet)** | Lightweight interactive desktop companion. | `Go` |
 | **[VS Code Organizer](https://github.com/bishnutosh-p/vscode-organizer)** | Tooling for organizing VS Code workspaces cleanly. | `TypeScript` |
