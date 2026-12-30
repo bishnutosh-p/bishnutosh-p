@@ -5,7 +5,7 @@
 **Computer Science Engineer · Developer Tools, Full-Stack Systems & Applied AI**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-bishnutosh--p-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bishnutosh-p)
-[![Resume](https://img.shields.io/badge/Resume-View-18181b?style=flat-square&logo=readthedocs&logoColor=white)](https://github.com/bishnutosh-p/Resume-Collection)
+[![Resume](https://img.shields.io/badge/Resume-View-18181b?style=flat-square&logo=readthedocs&logoColor=white)](https://github.com/bishnutosh-p/Resume-Collection/blob/main/Bishnutosh_Panda_Resume_December_2026.pdf)
 [![Relay](https://img.shields.io/badge/Relay-Homepage-3b82f6?style=flat-square&logo=googlechrome&logoColor=white)](https://relay-mcp.netlify.app)
 
 </div>
